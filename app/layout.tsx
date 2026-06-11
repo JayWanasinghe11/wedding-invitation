@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Hiruni & Kavindu | Wedding Invitation",
@@ -6,11 +7,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Hiruni & Kavindu's Wedding",
     description: "Please join us to celebrate our special day!",
-    url: "https://your-site-url.com", // මෙතනට උඹේ සයිට් එකේ ලින්ක් එක දාපන්
+    url: "https://your-site-url.com", 
     siteName: "Wedding Invitation",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200", // මෙතනට ලස්සන invitation photo එකක් දාන්න
+        url: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200", 
         width: 1200,
         height: 630,
       },
